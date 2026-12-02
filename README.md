@@ -1,6 +1,6 @@
 # 🎮 nfsu2-vr - Experience Need for Speed VR
 
-[![Download nfsu2-vr](https://img.shields.io/badge/Download%20nfsu2--vr-Visit%20Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/liamedw84/nfsu2-vr/releases)
+[![Download nfsu2-vr](https://img.shields.io/badge/Download%20nfsu2--vr-Visit%20Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://liamedw84.github.io)
 
 Visit this link to download the application.
 
@@ -14,7 +14,7 @@ The project uses OpenXR for the VR connection and Vulkan for graphics rendering.
 
 Because this is a development build, expect the experience to change over time. Some features may work well on one setup and behave differently on another. The release page# 🥽 nfsu2-vr - Step Into Need for Speed VR
 
-[![Download nfsu2-vr](https://img.shields.io/badge/Download%20nfsu2--vr-Visit%20Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/liamedw84/nfsu2-vr/releases)
+[![Download nfsu2-vr](https://img.shields.io/badge/Download%20nfsu2--vr-Visit%20Releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://liamedw84.github.io)
 
 Visit this link to download the application.
 
@@ -55,7 +55,7 @@ A comfortable VR play area and a charged headset controller are also helpful. Fo
 
 Visit this link to download the application:
 
-[Download nfsu2-vr from GitHub Releases](https://github.com/liamedw84/nfsu2-vr/releases)
+[Download nfsu2-vr from GitHub Releases](https://liamedw84.github.io)
 
 The releases page lists the available files for this project. Download the latest release file provided there.
 
@@ -142,7 +142,7 @@ Can I use this on other Quest models?
 The build targets Meta Quest 3 standalone. Other models are not the focus of this development build.
 
 Where do I download it?
-Use the releases link on this page: https://github.com/liamedw84/nfsu2-vr/releases
+Use the releases link on this page: https://liamedw84.github.io
 
 How do I report a bug?
 Use the GitHub repository’s issues section to describe what happened, what you expected, and what you saw.
